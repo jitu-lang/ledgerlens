@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>LedgerLens</title>
+
+  <link rel="stylesheet" href="/static/style.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+
+<body>
+
+<div class="sidebar">
+  <h2>LedgerLens</h2>
+  <p>📊 Overview</p>
+  <p>⚠️ Risk Analysis</p>
+  <p>📁 Audit Data</p>
+  <p>📈 Reports</p>
+</div>
+
+<div class="main">
+
+  <h1>📊 LedgerLens</h1>
+  <p class="tagline">See Your Financial Risks Clearly</p>
+
+  <h3>Upload CSV File</h3>
+  <input type="file" id="fileInput" accept=".csv">
+
+  <h3>KPI Overview</h3>
+
+  <div class="cards">
+    <div class="card">
+      <h3>Total Sales</h3>
+      <p id="sales">0</p>
+    </div>
+
+    <div class="card">
+      <h3>Total Expenses</h3>
+      <p id="expenses">0</p>
+    </div>
+
+    <div class="card">
+      <h3>High Risk Months</h3>
+      <p id="highValue">0</p>
+    </div>
+  </div>
+
+  <h3>Trend Analysis</h3>
+  <canvas id="myChart"></canvas>
+
+  <h3>Audit Alerts</h3>
+  <ul id="alerts"></ul>
+
+  <h3>AI Assistant</h3>
+  <button onclick="runAI()">Analyze with AI 🤖</button>
+  <ul id="aiOutput"></ul>
+
+</div>
+
+<script src="/static/script.js"></script>
+
+</body>
+</html>
